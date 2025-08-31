@@ -13,4 +13,5 @@ At launch, the tool greets users with an elegant blue ASCII-art logo: “RG Trac
 - **Multi‑source Package Tracking** 
 Capable of tracking packages from KakoBuy and other carriers—just enter your tracking number to get started.
 <img width="823" height="512" alt="image" src="https://github.com/user-attachments/assets/310ecc4e-cafa-40ea-ac60-d58ee7994230" />
+
 # 5 STARS = ENGLISH VERSION
